@@ -52,7 +52,7 @@ data = load_data()
 vegetables = sorted(data["item_std"].unique())
 markets = sorted(data["market"].unique())
 
-st.title("Lanka Sri Lanka Vegetable Price Predictor")
+st.title("Sri Lanka Vegetable Price Predictor")
 st.write("Estimates the retail price one week ahead.")
 
 vegetable = st.selectbox("Vegetable", vegetables)
